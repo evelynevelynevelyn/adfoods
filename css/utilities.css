@@ -1,0 +1,109 @@
+/* ============================================
+   A&D Foods — Utilities
+   ============================================ */
+
+/* Display */
+.d-none    { display: none; }
+.d-block   { display: block; }
+.d-flex    { display: flex; }
+.d-grid    { display: grid; }
+.d-inline  { display: inline; }
+
+/* Responsive display */
+@media (max-width: 767px) {
+  .d-hide-mobile { display: none; }
+}
+@media (min-width: 768px) {
+  .d-hide-desktop { display: none; }
+}
+
+/* Margin */
+.mt-0  { margin-top: 0; }
+.mt-1  { margin-top: var(--space-1); }
+.mt-2  { margin-top: var(--space-2); }
+.mt-3  { margin-top: var(--space-3); }
+.mt-4  { margin-top: var(--space-4); }
+.mt-6  { margin-top: var(--space-6); }
+.mt-8  { margin-top: var(--space-8); }
+.mt-12 { margin-top: var(--space-12); }
+
+.mb-0  { margin-bottom: 0; }
+.mb-1  { margin-bottom: var(--space-1); }
+.mb-2  { margin-bottom: var(--space-2); }
+.mb-3  { margin-bottom: var(--space-3); }
+.mb-4  { margin-bottom: var(--space-4); }
+.mb-6  { margin-bottom: var(--space-6); }
+.mb-8  { margin-bottom: var(--space-8); }
+.mb-12 { margin-bottom: var(--space-12); }
+
+.mx-auto { margin-inline: auto; }
+
+/* Padding */
+.p-0  { padding: 0; }
+.p-4  { padding: var(--space-4); }
+.p-6  { padding: var(--space-6); }
+.p-8  { padding: var(--space-8); }
+
+.py-4 { padding-block: var(--space-4); }
+.py-8 { padding-block: var(--space-8); }
+.py-12 { padding-block: var(--space-12); }
+
+.px-4 { padding-inline: var(--space-4); }
+.px-6 { padding-inline: var(--space-6); }
+
+/* Width */
+.w-full { width: 100%; }
+.max-w-sm { max-width: var(--container-sm); }
+.max-w-md { max-width: var(--container-md); }
+.max-w-lg { max-width: var(--container-lg); }
+
+/* Text */
+.text-xs    { font-size: var(--text-xs); }
+.text-sm    { font-size: var(--text-sm); }
+.text-base  { font-size: var(--text-base); }
+.text-lg    { font-size: var(--text-lg); }
+.text-xl    { font-size: var(--text-xl); }
+.text-2xl   { font-size: var(--text-2xl); }
+.text-3xl   { font-size: var(--text-3xl); }
+
+.font-display { font-family: var(--font-display); }
+.font-body    { font-family: var(--font-body); }
+
+.fw-regular  { font-weight: var(--fw-regular); }
+.fw-medium   { font-weight: var(--fw-medium); }
+.fw-semibold { font-weight: var(--fw-semibold); }
+.fw-bold     { font-weight: var(--fw-bold); }
+
+.text-primary     { color: var(--color-primary); }
+.text-accent      { color: var(--color-accent); }
+.text-light       { color: var(--color-text-light); }
+.text-white       { color: var(--color-white); }
+.text-gold        { color: var(--color-gold-500); }
+
+.uppercase  { text-transform: uppercase; }
+.tracking-wide { letter-spacing: var(--ls-wide); }
+.tracking-wider { letter-spacing: var(--ls-wider); }
+
+/* Background */
+.bg-navy   { background-color: var(--color-navy-900); }
+.bg-sand   { background-color: var(--color-sand-100); }
+.bg-white  { background-color: var(--color-white); }
+.bg-surface { background-color: var(--color-sand-200); }
+.bg-accent { background-color: var(--color-accent); }
+
+/* Borders */
+.border     { border: 1px solid var(--color-border); }
+.border-b   { border-bottom: 1px solid var(--color-border); }
+.border-t   { border-top: 1px solid var(--color-border); }
+.rounded    { border-radius: var(--radius-md); }
+.rounded-lg { border-radius: var(--radius-lg); }
+
+/* List reset */
+.list-unstyled {
+  list-style: none;
+  padding: 0;
+}
+
+.list-unstyled li {
+  margin-bottom: 0;
+}

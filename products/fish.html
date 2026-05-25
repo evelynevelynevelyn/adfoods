@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fish — A&D Foods</title>
+  <meta name="description" content="Over 70 varieties of the finest fish from around the world. Whole, fillet, steak, portion, H&G, loin, and more.">
+  <meta property="og:title" content="Fish — A&D Foods">
+  <meta property="og:description" content="Over 70 varieties of the finest fish from around the world.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adfoods.com/products/fish.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/utilities.css">
+  <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body class="page">
+
+  <!-- Header -->
+  <header class="site-header" data-sticky>
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="../" class="logo">
+          <span class="logo__name">A&amp;D Foods</span>
+          <span class="logo__tagline">Premium Seafood Since 1994</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+          <span class="nav-toggle__icon"></span>
+        </button>
+        <nav class="main-nav" id="main-nav">
+          <ul class="nav-list">
+            <li><a href="../">Home</a></li>
+            <li class="nav-has-dropdown">
+              <a href="../products.html" class="nav-link--active">Products</a>
+              <ul class="nav-dropdown">
+                <li><a href="shrimp.html">Shrimp</a></li>
+                <li><a href="fish.html">Fish</a></li>
+                <li><a href="seafood.html">Seafood</a></li>
+                <li><a href="sushi.html">Sushi</a></li>
+                <li><a href="grocery.html">Grocery</a></li>
+              </ul>
+            </li>
+            <li><a href="../about.html">Our Story</a></li>
+            <li><a href="../kitchen.html">Kitchen</a></li>
+            <li><a href="../careers.html">Careers</a></li>
+            <li><a href="../contact.html" class="nav-cta">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page__content">
+
+    <!-- Page Hero -->
+    <section class="page-hero" data-reveal="clip-up" style="background-image: url('https://picsum.photos/seed/adfoods-products-hero/1920/1080'); background-size: cover; background-position: center;">
+      <div class="page-hero__overlay"></div>
+      <div class="container">
+        <h1 class="page-hero__title">Fish</h1>
+        <p class="page-hero__subtitle">Over 70 varieties of the finest fish from around the world</p>
+      </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Home</a></li>
+          <li><a href="../products.html" class="nav-link--active">Products</a></li>
+          <li><a href="fish.html" aria-current="page">Fish</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Fish Filter & Grid -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Search -->
+        <div class="search-input-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" class="search-input" id="fish-search" placeholder="Search fish by name..." aria-label="Search fish">
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar" id="fish-filters">
+          <button class="filter-btn is-active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Whole">Whole</button>
+          <button class="filter-btn" data-filter="H&G">H&amp;G</button>
+          <button class="filter-btn" data-filter="Fillet">Fillet</button>
+          <button class="filter-btn" data-filter="Portion">Portion</button>
+          <button class="filter-btn" data-filter="Loin">Loin</button>
+          <button class="filter-btn" data-filter="Steak">Steak</button>
+          <button class="filter-btn" data-filter="Round">Round</button>
+          <button class="filter-btn" data-filter="Nugget">Nugget</button>
+          <button class="filter-btn" data-filter="Tail">Tail</button>
+        </div>
+
+        <!-- Fish Layout: Letter Nav + Grid -->
+        <div class="fish-layout">
+          <div class="letter-nav" id="letter-nav">
+            <a href="#letter-A">A</a>
+            <a href="#letter-B">B</a>
+            <a href="#letter-C">C</a>
+            <a href="#letter-D">D</a>
+            <a href="#letter-E">E</a>
+            <a href="#letter-F">F</a>
+            <a href="#letter-G">G</a>
+            <a href="#letter-H">H</a>
+            <a href="#letter-J">J</a>
+            <a href="#letter-L">L</a>
+            <a href="#letter-M">M</a>
+            <a href="#letter-O">O</a>
+            <a href="#letter-P">P</a>
+            <a href="#letter-R">R</a>
+            <a href="#letter-S">S</a>
+            <a href="#letter-T">T</a>
+            <a href="#letter-W">W</a>
+            <a href="#letter-Y">Y</a>
+          </div>
+
+          <div class="fish-grid-wrapper" id="fish-grid-wrapper">
+
+            <!-- A -->
+            <div class="fish-section" data-letter="A" id="letter-A">
+              <h2 class="fish-section__letter">A</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Anchovy" data-cuts="Whole,Fillet" data-letter="A">
+                  <div class="fish-card__name">Anchovy</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- B -->
+            <div class="fish-section" data-letter="B" id="letter-B">
+              <h2 class="fish-section__letter">B</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Black Cod" data-cuts="Fillet,Steak,Portion" data-letter="B">
+                  <div class="fish-card__name">Black Cod</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Steak</span>
+                    <span class="tag">Portion</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Blue Runner" data-cuts="Whole,Fillet" data-letter="B">
+                  <div class="fish-card__name">Blue Runner</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Branzino" data-cuts="Whole,Fillet" data-letter="B">
+                  <div class="fish-card__name">Branzino</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Butterfish" data-cuts="Whole,Fillet" data-letter="B">
+                  <div class="fish-card__name">Butterfish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- C -->
+            <div class="fish-section" data-letter="C" id="letter-C">
+              <h2 class="fish-section__letter">C</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Carp" data-cuts="Whole" data-letter="C">
+                  <div class="fish-card__name">Carp</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Catfish" data-cuts="Whole,Fillet" data-letter="C">
+                  <div class="fish-card__name">Catfish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Channel Catfish" data-cuts="Fillet" data-letter="C">
+                  <div class="fish-card__name">Channel Catfish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Codfish" data-cuts="Fillet,Portion,Steak,H&G" data-letter="C">
+                  <div class="fish-card__name">Codfish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Portion</span>
+                    <span class="tag">Steak</span>
+                    <span class="tag">H&amp;G</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Corvina" data-cuts="Fillet" data-letter="C">
+                  <div class="fish-card__name">Corvina</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Croaker" data-cuts="Whole" data-letter="C">
+                  <div class="fish-card__name">Croaker</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- D -->
+            <div class="fish-section" data-letter="D" id="letter-D">
+              <h2 class="fish-section__letter">D</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Dover Sole" data-cuts="Fillet" data-letter="D">
+                  <div class="fish-card__name">Dover Sole</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- E -->
+            <div class="fish-section" data-letter="E" id="letter-E">
+              <h2 class="fish-section__letter">E</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Escolar" data-cuts="Fillet" data-letter="E">
+                  <div class="fish-card__name">Escolar</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- F -->
+            <div class="fish-section" data-letter="F" id="letter-F">
+              <h2 class="fish-section__letter">F</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Flounder" data-cuts="Whole,Fillet" data-letter="F">
+                  <div class="fish-card__name">Flounder</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- G -->
+            <div class="fish-section" data-letter="G" id="letter-G">
+              <h2 class="fish-section__letter">G</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Goby" data-cuts="Whole" data-letter="G">
+                  <div class="fish-card__name">Goby</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Golden Thread" data-cuts="Whole,Fillet" data-letter="G">
+                  <div class="fish-card__name">Golden Thread</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Grey Sole" data-cuts="Fillet" data-letter="G">
+                  <div class="fish-card__name">Grey Sole</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Grouper" data-cuts="Fillet,Steak,Whole" data-letter="G">
+                  <div class="fish-card__name">Grouper</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Steak</span>
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- H -->
+            <div class="fish-section" data-letter="H" id="letter-H">
+              <h2 class="fish-section__letter">H</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Halibut" data-cuts="Fillet,Steak,Portion,H&G" data-letter="H">
+                  <div class="fish-card__name">Halibut</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Steak</span>
+                    <span class="tag">Portion</span>
+                    <span class="tag">H&amp;G</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Herring" data-cuts="Whole" data-letter="H">
+                  <div class="fish-card__name">Herring</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Hilsa" data-cuts="Whole" data-letter="H">
+                  <div class="fish-card__name">Hilsa</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- J -->
+            <div class="fish-section" data-letter="J" id="letter-J">
+              <h2 class="fish-section__letter">J</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Jack Carvalles" data-cuts="Whole" data-letter="J">
+                  <div class="fish-card__name">Jack Carvalles</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- L -->
+            <div class="fish-section" data-letter="L" id="letter-L">
+              <h2 class="fish-section__letter">L</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Lane Snapper" data-cuts="Whole,Fillet" data-letter="L">
+                  <div class="fish-card__name">Lane Snapper</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Large Mouth Bass" data-cuts="Whole,Fillet" data-letter="L">
+                  <div class="fish-card__name">Large Mouth Bass</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- M -->
+            <div class="fish-section" data-letter="M" id="letter-M">
+              <h2 class="fish-section__letter">M</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Mackerel" data-cuts="Whole,Fillet,H&G" data-letter="M">
+                  <div class="fish-card__name">Mackerel</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                    <span class="tag">H&amp;G</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Mahi Mahi" data-cuts="Fillet,Steak,Portion,H&G" data-letter="M">
+                  <div class="fish-card__name">Mahi Mahi</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Steak</span>
+                    <span class="tag">Portion</span>
+                    <span class="tag">H&amp;G</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Milk Fish" data-cuts="Whole" data-letter="M">
+                  <div class="fish-card__name">Milk Fish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Monk Fish" data-cuts="Fillet,Tail" data-letter="M">
+                  <div class="fish-card__name">Monk Fish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Tail</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Mullet" data-cuts="Whole" data-letter="M">
+                  <div class="fish-card__name">Mullet</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- O -->
+            <div class="fish-section" data-letter="O" id="letter-O">
+              <h2 class="fish-section__letter">O</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Ocean Perch" data-cuts="Whole,Fillet" data-letter="O">
+                  <div class="fish-card__name">Ocean Perch</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Orange Roughy" data-cuts="Fillet,Whole" data-letter="O">
+                  <div class="fish-card__name">Orange Roughy</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- P -->
+            <div class="fish-section" data-letter="P" id="letter-P">
+              <h2 class="fish-section__letter">P</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Parrotfish" data-cuts="Whole" data-letter="P">
+                  <div class="fish-card__name">Parrotfish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Pollock" data-cuts="Fillet,Portion" data-letter="P">
+                  <div class="fish-card__name">Pollock</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Portion</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Pomfret Black" data-cuts="Whole" data-letter="P">
+                  <div class="fish-card__name">Pomfret Black</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Pomfret Golden" data-cuts="Whole" data-letter="P">
+                  <div class="fish-card__name">Pomfret Golden</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Pomfret Silver" data-cuts="Whole,Fillet" data-letter="P">
+                  <div class="fish-card__name">Pomfret Silver</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- R -->
+            <div class="fish-section" data-letter="R" id="letter-R">
+              <h2 class="fish-section__letter">R</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Rabbit Fish" data-cuts="Whole" data-letter="R">
+                  <div class="fish-card__name">Rabbit Fish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Red Drum" data-cuts="Fillet" data-letter="R">
+                  <div class="fish-card__name">Red Drum</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Rex Sole" data-cuts="Fillet" data-letter="R">
+                  <div class="fish-card__name">Rex Sole</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Ribbonfish" data-cuts="Whole" data-letter="R">
+                  <div class="fish-card__name">Ribbonfish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Robalo" data-cuts="Fillet,Whole" data-letter="R">
+                  <div class="fish-card__name">Robalo</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Rohu" data-cuts="Whole" data-letter="R">
+                  <div class="fish-card__name">Rohu</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- S -->
+            <div class="fish-section" data-letter="S" id="letter-S">
+              <h2 class="fish-section__letter">S</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Salmon" data-cuts="Fillet,Steak,Portion,H&G" data-letter="S">
+                  <div class="fish-card__name">Salmon</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Steak</span>
+                    <span class="tag">Portion</span>
+                    <span class="tag">H&amp;G</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Sardine" data-cuts="Whole" data-letter="S">
+                  <div class="fish-card__name">Sardine</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Saury" data-cuts="Whole" data-letter="S">
+                  <div class="fish-card__name">Saury</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Scad" data-cuts="Whole" data-letter="S">
+                  <div class="fish-card__name">Scad</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Sea Bass" data-cuts="Whole,Fillet" data-letter="S">
+                  <div class="fish-card__name">Sea Bass</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Sea Bream" data-cuts="Whole,Fillet" data-letter="S">
+                  <div class="fish-card__name">Sea Bream</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Sea Trout" data-cuts="Fillet" data-letter="S">
+                  <div class="fish-card__name">Sea Trout</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Silver Fish" data-cuts="Whole" data-letter="S">
+                  <div class="fish-card__name">Silver Fish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Skate Wings" data-cuts="Whole" data-letter="S">
+                  <div class="fish-card__name">Skate Wings</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Smelt" data-cuts="Whole" data-letter="S">
+                  <div class="fish-card__name">Smelt</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Snapper Red" data-cuts="Whole,Fillet" data-letter="S">
+                  <div class="fish-card__name">Snapper Red</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Snapper Scarlet" data-cuts="Whole,Fillet" data-letter="S">
+                  <div class="fish-card__name">Snapper Scarlet</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Snapper Yellow Tail" data-cuts="Whole,Fillet" data-letter="S">
+                  <div class="fish-card__name">Snapper Yellow Tail</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Striped Bass" data-cuts="Fillet,Whole" data-letter="S">
+                  <div class="fish-card__name">Striped Bass</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">Whole</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Swai" data-cuts="Fillet" data-letter="S">
+                  <div class="fish-card__name">Swai</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Swordfish" data-cuts="Steak,Loin" data-letter="S">
+                  <div class="fish-card__name">Swordfish</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Steak</span>
+                    <span class="tag">Loin</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- T -->
+            <div class="fish-section" data-letter="T" id="letter-T">
+              <h2 class="fish-section__letter">T</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Tilapia" data-cuts="Whole,Fillet" data-letter="T">
+                  <div class="fish-card__name">Tilapia</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Tuna" data-cuts="Steak,Loin,Fillet" data-letter="T">
+                  <div class="fish-card__name">Tuna</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Steak</span>
+                    <span class="tag">Loin</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Turbot" data-cuts="Whole,Fillet" data-letter="T">
+                  <div class="fish-card__name">Turbot</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- W -->
+            <div class="fish-section" data-letter="W" id="letter-W">
+              <h2 class="fish-section__letter">W</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Wahoo" data-cuts="Steak,Fillet" data-letter="W">
+                  <div class="fish-card__name">Wahoo</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Steak</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+                <div class="fish-card" data-reveal="scale-up" data-name="Whiting" data-cuts="Whole,Fillet" data-letter="W">
+                  <div class="fish-card__name">Whiting</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Whole</span>
+                    <span class="tag">Fillet</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Y -->
+            <div class="fish-section" data-letter="Y" id="letter-Y">
+              <h2 class="fish-section__letter">Y</h2>
+              <div class="fish-grid" data-reveal-group>
+                <div class="fish-card" data-reveal="scale-up" data-name="Yellowtail Hamachi" data-cuts="Fillet,H&G" data-letter="Y">
+                  <div class="fish-card__name">Yellowtail Hamachi</div>
+                  <div class="fish-card__cuts">
+                    <span class="tag">Fillet</span>
+                    <span class="tag">H&amp;G</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- No Results -->
+        <div class="no-results" id="no-results">
+          <p>No fish match your search. Try a different name or filter.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Treated & Preserved -->
+    <section class="section bg-sand">
+      <div class="container">
+        <div class="section-header" data-reveal="clip-up">
+          <p class="section-header__overline">Specialty</p>
+          <h2 class="section-header__title">Treated &amp; Preserved</h2>
+          <div class="gold-divider" data-reveal></div>
+        </div>
+        <div class="fish-grid" data-reveal-group>
+          <div class="fish-card" data-reveal="scale-up" data-name="Pickled Mackerel" data-cuts="Whole" data-letter="P">
+            <div class="fish-card__name">Pickled Mackerel</div>
+            <div class="fish-card__cuts">
+              <span class="tag">Whole</span>
+            </div>
+          </div>
+          <div class="fish-card" data-reveal="scale-up" data-name="Salted Cod" data-cuts="Whole" data-letter="S">
+            <div class="fish-card__name">Salted Cod</div>
+            <div class="fish-card__cuts">
+              <span class="tag">Whole</span>
+            </div>
+          </div>
+          <div class="fish-card" data-reveal="scale-up" data-name="Salted Pollock" data-cuts="Whole" data-letter="S">
+            <div class="fish-card__name">Salted Pollock</div>
+            <div class="fish-card__cuts">
+              <span class="tag">Whole</span>
+            </div>
+          </div>
+          <div class="fish-card" data-reveal="scale-up" data-name="Smoked Herring" data-cuts="Whole" data-letter="S">
+            <div class="fish-card__name">Smoked Herring</div>
+            <div class="fish-card__cuts">
+              <span class="tag">Whole</span>
+            </div>
+          </div>
+          <div class="fish-card" data-reveal="scale-up" data-name="Smoked Salmon" data-cuts="Fillet" data-letter="S">
+            <div class="fish-card__name">Smoked Salmon</div>
+            <div class="fish-card__cuts">
+              <span class="tag">Fillet</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand__name">A&amp;D Foods</div>
+          <p class="footer-brand__text">We're not the biggest fish in the sea, just the best! Premium seafood sourced globally and delivered with integrity since 1994.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-links">
+            <li><a href="shrimp.html">Shrimp</a></li>
+            <li><a href="fish.html">Fish</a></li>
+            <li><a href="seafood.html">Seafood</a></li>
+            <li><a href="sushi.html">Sushi</a></li>
+            <li><a href="grocery.html">Grocery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="../about.html">Our Story</a></li>
+            <li><a href="../kitchen.html">Kitchen</a></li>
+            <li><a href="../careers.html">Careers</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact</h4>
+          <p>2075 Boggs Rd NW<br>Duluth, GA 30096</p>
+          <p><a href="tel:6785410234">678-541-0234</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 A&amp;D Foods. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M10 16V4M4 10l6-6 6 6"/>
+    </svg>
+  </button>
+
+  <script src="../js/nav.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/filter.js"></script>
+</body>
+</html>

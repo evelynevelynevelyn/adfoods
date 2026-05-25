@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sushi — A&D Foods</title>
+  <meta name="description" content="Sushi products: prepared items, sushi-grade fish, and accompaniments for your sushi bar or restaurant.">
+  <meta property="og:title" content="Sushi — A&D Foods">
+  <meta property="og:description" content="Prepared sushi items, sushi-grade fish, and accompaniments from A&D Foods.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adfoods.com/products/sushi.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/utilities.css">
+  <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body class="page">
+
+  <!-- Header -->
+  <header class="site-header" data-sticky>
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="../" class="logo">
+          <span class="logo__name">A&amp;D Foods</span>
+          <span class="logo__tagline">Premium Seafood Since 1994</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+          <span class="nav-toggle__icon"></span>
+        </button>
+        <nav class="main-nav" id="main-nav">
+          <ul class="nav-list">
+            <li><a href="../">Home</a></li>
+            <li class="nav-has-dropdown">
+              <a href="../products.html" class="nav-link--active">Products</a>
+              <ul class="nav-dropdown">
+                <li><a href="shrimp.html">Shrimp</a></li>
+                <li><a href="fish.html">Fish</a></li>
+                <li><a href="seafood.html">Seafood</a></li>
+                <li><a href="sushi.html">Sushi</a></li>
+                <li><a href="grocery.html">Grocery</a></li>
+              </ul>
+            </li>
+            <li><a href="../about.html">Our Story</a></li>
+            <li><a href="../kitchen.html">Kitchen</a></li>
+            <li><a href="../careers.html">Careers</a></li>
+            <li><a href="../contact.html" class="nav-cta">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page__content">
+
+    <!-- Page Hero -->
+    <section class="page-hero" data-reveal="clip-up" style="background-image: url('https://picsum.photos/seed/adfoods-products-hero/1920/1080'); background-size: cover; background-position: center;">
+      <div class="page-hero__overlay"></div>
+      <div class="container">
+        <h1 class="page-hero__title">Sushi</h1>
+        <p class="page-hero__subtitle">Prepared items, sushi-grade fish &amp; accompaniments</p>
+      </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Home</a></li>
+          <li><a href="../products.html" class="nav-link--active">Products</a></li>
+          <li><a href="sushi.html" aria-current="page">Sushi</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Tabs Navigation -->
+    <section class="section">
+      <div class="container">
+
+        <div class="tabs" data-tabs>
+          <div class="tabs__nav" role="tablist">
+            <button class="tabs__tab is-active" role="tab" aria-selected="true" data-tab="prepared">Prepared Items</button>
+            <button class="tabs__tab" role="tab" aria-selected="false" data-tab="sushi-grade">Sushi-Grade Fish</button>
+            <button class="tabs__tab" role="tab" aria-selected="false" data-tab="accompaniments">Accompaniments</button>
+          </div>
+
+          <!-- Prepared Items Tab -->
+          <div class="tabs__panel is-active" id="tab-prepared" data-panel="prepared" role="tabpanel">
+            <div class="section-header mb-8" data-reveal="clip-up">
+              <p class="section-header__overline">Ready to Serve</p>
+              <h2 class="section-header__title">Prepared Items</h2>
+              <div class="gold-divider" data-reveal></div>
+            </div>
+            <div class="grid grid--2-md grid--3-lg" data-reveal-group>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">BBQ Eel</h4>
+                  <p class="card__text">Unagi fillets, glazed and ready to serve. Available in various pack sizes.</p>
+                  <span class="tag">4x1# / 6x8oz</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Ebi (Shrimp)</h4>
+                  <p class="card__text">Cooked and butterflied shrimp for nigiri and rolls. Consistent size and quality.</p>
+                  <span class="tag">8/12ct / 10/15ct</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Amaebi (Sweet Shrimp)</h4>
+                  <p class="card__text">Sweet shrimp for nigiri, served raw or lightly prepared. Delicate flavor.</p>
+                  <span class="tag">6x1#</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Tempura Shrimp</h4>
+                  <p class="card__text">Batter-fried shrimp for tempura rolls and plating. Crispy and consistent.</p>
+                  <span class="tag">10/15ct / 16/20ct</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Soft Shell Crab</h4>
+                  <p class="card__text">Cleaned and ready for spider rolls or tempura preparations.</p>
+                  <span class="tag">Medium / Large / Jumbo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sushi-Grade Fish Tab -->
+          <div class="tabs__panel" id="tab-sushi-grade" data-panel="sushi-grade" role="tabpanel">
+            <div class="section-header mb-8" data-reveal="clip-up">
+              <p class="section-header__overline">Premium Cuts</p>
+              <h2 class="section-header__title">Sushi-Grade Fish</h2>
+              <div class="gold-divider" data-reveal></div>
+            </div>
+            <div class="grid grid--2-md grid--3-lg" data-reveal-group>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Salmon</h4>
+                  <p class="card__text">Sushi-grade salmon fillets and portions. Atlantic and Norwegian varieties available.</p>
+                  <span class="tag">Fillet / Portion / H&amp;G</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Tuna</h4>
+                  <p class="card__text">Premium yellowfin and bigeye tuna. Loins, steaks, and blocks for sashimi and nigiri.</p>
+                  <span class="tag">Steak / Loin / Fillet</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Hamachi</h4>
+                  <p class="card__text">Yellowtail (Hamachi) fillets and H&amp;G. Rich, buttery flavor prized for sushi.</p>
+                  <span class="tag">Fillet / H&amp;G</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accompaniments Tab -->
+          <div class="tabs__panel" id="tab-accompaniments" data-panel="accompaniments" role="tabpanel">
+            <div class="section-header mb-8" data-reveal="clip-up">
+              <p class="section-header__overline">Essentials</p>
+              <h2 class="section-header__title">Accompaniments</h2>
+              <div class="gold-divider" data-reveal></div>
+            </div>
+            <div class="grid grid--2-md grid--3-lg" data-reveal-group>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Nori</h4>
+                  <p class="card__text">Premium roasted seaweed sheets for maki and hand rolls. Full-size and half-size available.</p>
+                  <span class="tag">50ct / 100ct</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Ginger</h4>
+                  <p class="card__text">Pickled ginger (gari) for palate cleansing. Sliced and ready to serve.</p>
+                  <span class="tag">1 GAL / 5#</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Roe</h4>
+                  <p class="card__text">Tobiko, masago, and ikura in various colors for garnish and gunkan-style nigiri.</p>
+                  <span class="tag">500g / 1kg</span>
+                </div>
+              </div>
+              <div class="card" data-reveal="scale-up">
+                <div class="card__content">
+                  <h4 class="card__title">Soy Sheets</h4>
+                  <p class="card__text">Soy paper wrappers in multiple colors for creative maki presentations.</p>
+                  <span class="tag">100ct / 200ct</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand__name">A&amp;D Foods</div>
+          <p class="footer-brand__text">We're not the biggest fish in the sea, just the best! Premium seafood sourced globally and delivered with integrity since 1994.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-links">
+            <li><a href="shrimp.html">Shrimp</a></li>
+            <li><a href="fish.html">Fish</a></li>
+            <li><a href="seafood.html">Seafood</a></li>
+            <li><a href="sushi.html">Sushi</a></li>
+            <li><a href="grocery.html">Grocery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="../about.html">Our Story</a></li>
+            <li><a href="../kitchen.html">Kitchen</a></li>
+            <li><a href="../careers.html">Careers</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact</h4>
+          <p>2075 Boggs Rd NW<br>Duluth, GA 30096</p>
+          <p><a href="tel:6785410234">678-541-0234</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 A&amp;D Foods. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M10 16V4M4 10l6-6 6 6"/>
+    </svg>
+  </button>
+
+  <script src="../js/nav.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/filter.js"></script>
+</body>
+</html>

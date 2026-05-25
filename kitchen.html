@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kitchen — A&D Foods</title>
+  <meta name="description" content="Seafood recipes and cooking inspiration from A&D Foods. Learn how to prepare our premium shrimp, fish, and seafood products.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="page">
+
+  <header class="site-header" data-sticky>
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="/" class="logo">
+          <span class="logo__name">A&amp;D Foods</span>
+          <span class="logo__tagline">Premium Seafood Since 1994</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+          <span class="nav-toggle__icon"></span>
+        </button>
+        <nav class="main-nav" id="main-nav">
+          <ul class="nav-list">
+            <li><a href="/">Home</a></li>
+            <li class="nav-has-dropdown">
+              <a href="products.html">Products</a>
+              <ul class="nav-dropdown">
+                <li><a href="products/shrimp.html">Shrimp</a></li>
+                <li><a href="products/fish.html">Fish</a></li>
+                <li><a href="products/seafood.html">Seafood</a></li>
+                <li><a href="products/sushi.html">Sushi</a></li>
+                <li><a href="products/grocery.html">Grocery</a></li>
+              </ul>
+            </li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="kitchen.html" class="nav-link--active">Kitchen</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="page__content">
+    <section class="page-hero" style="background-image: url('https://picsum.photos/seed/adfoods-kitchen-hero/1920/1080'); background-size: cover; background-position: center;">
+      <div class="page-hero__overlay"></div>
+      <div class="container">
+        <h1 class="page-hero__title">A&amp;D Kitchen</h1>
+        <p class="page-hero__subtitle">Seafood recipes and cooking inspiration</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal="clip-up">
+          <h2 class="section-header__title">Featured Recipes</h2>
+          <div class="gold-divider" data-reveal></div>
+          <p class="section-header__text">Explore creative ways to prepare our premium seafood products. From simple weeknight dinners to impressive centerpieces.</p>
+        </div>
+
+        <div class="grid grid--2-md grid--3-lg" data-reveal-group>
+          <!-- Recipe 1 -->
+          <article class="recipe-card" data-reveal="scale-up">
+            <div class="recipe-card__image">
+              <img src="https://picsum.photos/seed/adfoods-recipe-1/600/400" alt="Garlic Butter Shrimp" loading="lazy">
+            </div>
+            <div class="recipe-card__content">
+              <span class="recipe-card__tag">Shrimp</span>
+              <h3 class="recipe-card__title">Garlic Butter Shrimp</h3>
+              <p class="recipe-card__text">Perfectly seared white shrimp tossed in a rich garlic butter sauce with fresh herbs. A classic that never disappoints.</p>
+            </div>
+          </article>
+
+          <!-- Recipe 2 -->
+          <article class="recipe-card" data-reveal="scale-up">
+            <div class="recipe-card__image">
+              <img src="https://picsum.photos/seed/adfoods-recipe-2/600/400" alt="Pan-Seared Salmon" loading="lazy">
+            </div>
+            <div class="recipe-card__content">
+              <span class="recipe-card__tag">Fish</span>
+              <h3 class="recipe-card__title">Pan-Seared Salmon</h3>
+              <p class="recipe-card__text">Crispy-skinned salmon fillet with a lemon dill sauce. Simple elegance on a plate.</p>
+            </div>
+          </article>
+
+          <!-- Recipe 3 -->
+          <article class="recipe-card" data-reveal="scale-up">
+            <div class="recipe-card__image">
+              <img src="https://picsum.photos/seed/adfoods-recipe-3/600/400" alt="Grilled Lobster Tails" loading="lazy">
+            </div>
+            <div class="recipe-card__content">
+              <span class="recipe-card__tag">Seafood</span>
+              <h3 class="recipe-card__title">Grilled Lobster Tails</h3>
+              <p class="recipe-card__text">Butter-basted lobster tails grilled to perfection. A show-stopping main course.</p>
+            </div>
+          </article>
+
+          <!-- Recipe 4 -->
+          <article class="recipe-card" data-reveal="scale-up">
+            <div class="recipe-card__image">
+              <img src="https://picsum.photos/seed/adfoods-recipe-4/600/400" alt="Black Tiger Tempura" loading="lazy">
+            </div>
+            <div class="recipe-card__content">
+              <span class="recipe-card__tag">Shrimp</span>
+              <h3 class="recipe-card__title">Black Tiger Tempura</h3>
+              <p class="recipe-card__text">Light and crispy tempura using our Black Tiger shrimp. Served with tentsuyu dipping sauce.</p>
+            </div>
+          </article>
+
+          <!-- Recipe 5 -->
+          <article class="recipe-card" data-reveal="scale-up">
+            <div class="recipe-card__image">
+              <img src="https://picsum.photos/seed/adfoods-recipe-5/600/400" alt="Coconut Shrimp" loading="lazy">
+            </div>
+            <div class="recipe-card__content">
+              <span class="recipe-card__tag">Shrimp</span>
+              <h3 class="recipe-card__title">Coconut Shrimp</h3>
+              <p class="recipe-card__text">Crispy coconut-crusted shrimp with a sweet chili dipping sauce. A crowd favorite.</p>
+            </div>
+          </article>
+
+          <!-- Recipe 6 -->
+          <article class="recipe-card" data-reveal="scale-up">
+            <div class="recipe-card__image">
+              <img src="https://picsum.photos/seed/adfoods-recipe-6/600/400" alt="Mussels in White Wine" loading="lazy">
+            </div>
+            <div class="recipe-card__content">
+              <span class="recipe-card__tag">Seafood</span>
+              <h3 class="recipe-card__title">Mussels in White Wine</h3>
+              <p class="recipe-card__text">Steamed mussels in a fragrant white wine, garlic, and herb broth. Perfect with crusty bread.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner" data-reveal="clip-up">
+      <div class="container">
+        <h2 class="cta-banner__title">Have a Recipe to Share?</h2>
+        <p class="cta-banner__text">We'd love to hear how you prepare our products. Get in touch with your culinary creations.</p>
+        <a href="contact.html" class="btn btn--primary btn--lg">Contact Us</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand__name">A&amp;D Foods</div>
+          <p class="footer-brand__text">We're not the biggest fish in the sea, just the best! Premium seafood sourced globally and delivered with integrity since 1994.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-links">
+            <li><a href="products/shrimp.html">Shrimp</a></li>
+            <li><a href="products/fish.html">Fish</a></li>
+            <li><a href="products/seafood.html">Seafood</a></li>
+            <li><a href="products/sushi.html">Sushi</a></li>
+            <li><a href="products/grocery.html">Grocery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="kitchen.html">Kitchen</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact</h4>
+          <p>2075 Boggs Rd NW<br>Duluth, GA 30096</p>
+          <p><a href="tel:6785410234">678-541-0234</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 A&amp;D Foods. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M10 16V4M4 10l6-6 6 6"/>
+    </svg>
+  </button>
+
+  <script src="js/nav.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
